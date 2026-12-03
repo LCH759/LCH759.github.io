@@ -1,8 +1,40 @@
 {
   "ok": true,
   "source": "GitHub同域公告镜像",
-  "updatedAt": "2026-12-02T07:16:29.362601+00:00",
+  "updatedAt": "2026-12-03T09:12:43.599208+00:00",
   "items": [
+    {
+      "id": "AN202612021832302436",
+      "title": "恒瑞医药:H股公告-翌日披露报表",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-02 16:55:54",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612021832302436.html"
+    },
+    {
+      "id": "AN202612021832302063",
+      "title": "恒瑞医药:恒瑞医药关于获得药物临床试验批准通知书的公告",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-02 16:49:54",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612021832302063.html"
+    },
+    {
+      "id": "AN202612021832302061",
+      "title": "恒瑞医药:恒瑞医药关于药品上市许可申请获受理的提示性公告",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-02 16:49:30",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612021832302061.html"
+    },
+    {
+      "id": "AN202612021832302062",
+      "title": "恒瑞医药:恒瑞医药关于获得药物临床试验批准通知书的公告",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-02 16:49:54",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612021832302062.html"
+    },
     {
       "id": "AN202612011832263149",
       "title": "恒瑞医药:H股公告-翌日披露报表",
@@ -16,7 +48,7 @@
       "title": "恒瑞医药:H股公告-证券变动月报表",
       "stock": "恒瑞医药",
       "code": "600276",
-      "time": "2026-12-01 17:24:28",
+      "time": "2026-12-01 17:24:27",
       "url": "https://data.eastmoney.com/notices/detail/600276/AN202612011832259755.html"
     },
     {
@@ -370,38 +402,6 @@
       "code": "600276",
       "time": "2026-10-22 17:03:42",
       "url": "https://data.eastmoney.com/notices/detail/600276/AN202610221830802692.html"
-    },
-    {
-      "id": "AN202610221830802693",
-      "title": "恒瑞医药:恒瑞医药关于回购公司A股股份的进展公告",
-      "stock": "恒瑞医药",
-      "code": "600276",
-      "time": "2026-10-22 17:03:42",
-      "url": "https://data.eastmoney.com/notices/detail/600276/AN202610221830802693.html"
-    },
-    {
-      "id": "AN202610191830688126",
-      "title": "恒瑞医药:H股公告-翌日披露报表",
-      "stock": "恒瑞医药",
-      "code": "600276",
-      "time": "2026-10-19 18:21:30",
-      "url": "https://data.eastmoney.com/notices/detail/600276/AN202610191830688126.html"
-    },
-    {
-      "id": "AN202610161830617063",
-      "title": "恒瑞医药:H股公告-翌日披露报表",
-      "stock": "恒瑞医药",
-      "code": "600276",
-      "time": "2026-10-16 17:18:39",
-      "url": "https://data.eastmoney.com/notices/detail/600276/AN202610161830617063.html"
-    },
-    {
-      "id": "AN202610141830462396",
-      "title": "恒瑞医药:H股公告-董事会会议通告",
-      "stock": "恒瑞医药",
-      "code": "600276",
-      "time": "2026-10-14 16:51:54",
-      "url": "https://data.eastmoney.com/notices/detail/600276/AN202610141830462396.html"
     }
   ]
 }
