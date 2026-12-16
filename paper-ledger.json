@@ -2,8 +2,8 @@
   "ok": true,
   "source": "GitHub同域前向模拟盘镜像 · 东方财富/腾讯公开前复权日线（自动备用）",
   "startedAt": "2026-08-15",
-  "updatedAt": "2026-12-15T11:43:38.453738+08:00",
-  "days": 79,
+  "updatedAt": "2026-12-16T10:58:10.280275+08:00",
+  "days": 80,
   "method": "MA10/MA30趋势规则；收盘形成信号，下一交易日开盘模拟执行；单边摩擦0.12%",
   "entries": [
     {
@@ -3165,13 +3165,53 @@
           "equity": 0.91808498
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 0.92925779,
+      "dailyReturn": -0.00422761,
+      "assets": [
+        {
+          "code": "600276",
+          "name": "恒瑞医药",
+          "open": 47.9,
+          "close": 48.01,
+          "executedSignal": 0,
+          "nextSignal": 0,
+          "action": "下一日开盘模拟卖出",
+          "blocked": false,
+          "equity": 0.97357204
+        },
+        {
+          "code": "603259",
+          "name": "药明康德",
+          "open": 145.01,
+          "close": 149.55,
+          "executedSignal": 0,
+          "nextSignal": 1,
+          "action": "空仓",
+          "blocked": false,
+          "equity": 0.89152018
+        },
+        {
+          "code": "159748",
+          "name": "创新药ETF富国",
+          "open": 0.795,
+          "close": 0.803,
+          "executedSignal": 1,
+          "nextSignal": 1,
+          "action": "持有",
+          "blocked": false,
+          "equity": 0.92268115
+        }
+      ]
     }
   ],
   "state": {
     "600276": {
-      "cash": 0.0,
-      "shares": 0.020349514234389358,
-      "position": 1
+      "cash": 0.9735720417490575,
+      "shares": 0.0,
+      "position": 0
     },
     "603259": {
       "cash": 0.8915201797428739,
