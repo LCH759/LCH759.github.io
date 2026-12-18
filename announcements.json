@@ -1,8 +1,16 @@
 {
   "ok": true,
   "source": "GitHub同域公告镜像",
-  "updatedAt": "2026-12-17T16:27:26.452529+00:00",
+  "updatedAt": "2026-12-18T11:12:10.111040+00:00",
   "items": [
+    {
+      "id": "AN202612181832876686",
+      "title": "恒瑞医药:H股公告-翌日披露报表",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-18 17:27:27",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612181832876686.html"
+    },
     {
       "id": "AN202612171832837694",
       "title": "恒瑞医药:H股公告-翌日披露报表",
@@ -136,7 +144,7 @@
       "title": "恒瑞医药:H股公告-证券变动月报表",
       "stock": "恒瑞医药",
       "code": "600276",
-      "time": "2026-12-01 17:24:28",
+      "time": "2026-12-01 17:24:27",
       "url": "https://data.eastmoney.com/notices/detail/600276/AN202612011832259755.html"
     },
     {
@@ -394,14 +402,6 @@
       "code": "600276",
       "time": "2026-11-02 16:46:00",
       "url": "https://data.eastmoney.com/notices/detail/600276/AN202611021831319895.html"
-    },
-    {
-      "id": "AN202611021831317303",
-      "title": "恒瑞医药:恒瑞医药关于回购公司A股股份的进展公告",
-      "stock": "恒瑞医药",
-      "code": "600276",
-      "time": "2026-11-02 16:31:48",
-      "url": "https://data.eastmoney.com/notices/detail/600276/AN202611021831317303.html"
     }
   ]
 }
