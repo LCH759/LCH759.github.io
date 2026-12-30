@@ -1,8 +1,16 @@
 {
   "ok": true,
   "source": "GitHub同域公告镜像",
-  "updatedAt": "2026-12-29T15:59:04.995112+00:00",
+  "updatedAt": "2026-12-30T17:35:30.580171+00:00",
   "items": [
+    {
+      "id": "AN202612301833393706",
+      "title": "恒瑞医药:H股公告-翌日披露报表",
+      "stock": "恒瑞医药",
+      "code": "600276",
+      "time": "2026-12-30 18:10:39",
+      "url": "https://data.eastmoney.com/notices/detail/600276/AN202612301833393706.html"
+    },
     {
       "id": "AN202612291833314625",
       "title": "恒瑞医药:H股公告-翌日披露报表",
@@ -394,14 +402,6 @@
       "code": "600276",
       "time": "2026-11-12 16:43:57",
       "url": "https://data.eastmoney.com/notices/detail/600276/AN202611121831656481.html"
-    },
-    {
-      "id": "AN202611101831570061",
-      "title": "药明康德:自愿性公告",
-      "stock": "药明康德",
-      "code": "603259",
-      "time": "2026-11-10 07:59:42",
-      "url": "https://data.eastmoney.com/notices/detail/603259/AN202611101831570061.html"
     }
   ]
 }
